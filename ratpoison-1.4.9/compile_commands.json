@@ -1,0 +1,482 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "bar.o",
+      "bar.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/bar.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/bar.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "actions.o",
+      "actions.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/actions.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/actions.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "completions.o",
+      "completions.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/completions.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/completions.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "communications.o",
+      "communications.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/communications.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/communications.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "editor.o",
+      "editor.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/editor.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/editor.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "events.o",
+      "events.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/events.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/events.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "format.o",
+      "format.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/format.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/format.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "frame.o",
+      "frame.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/frame.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/frame.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "getopt.o",
+      "getopt.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/getopt.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/getopt.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "getopt1.o",
+      "getopt1.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/getopt1.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/getopt1.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "globals.o",
+      "globals.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/globals.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/globals.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "group.o",
+      "group.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/group.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/group.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "history.o",
+      "history.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/history.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/history.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "hook.o",
+      "hook.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/hook.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/hook.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "input.o",
+      "input.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/input.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/input.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "linkedlist.o",
+      "linkedlist.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/linkedlist.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/linkedlist.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "main.o",
+      "main.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/main.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/main.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "manage.o",
+      "manage.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/manage.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/manage.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "number.o",
+      "number.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/number.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/number.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "sbuf.o",
+      "sbuf.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/sbuf.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/sbuf.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "screen.o",
+      "screen.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/screen.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/screen.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "split.o",
+      "split.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/split.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/split.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "window.o",
+      "window.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/window.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/window.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-DHAVE_CONFIG_H",
+      "-I.",
+      "-DSYSCONFDIR=\"/usr/local/etc\"",
+      "-I/usr/include/freetype2",
+      "-I/usr/include/libpng16",
+      "-Wall",
+      "-g",
+      "-O2",
+      "-c",
+      "-o",
+      "xrandr.o",
+      "xrandr.c"
+    ],
+    "directory": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src",
+    "file": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/xrandr.c",
+    "output": "/workspaces/GaviotaGayWM/ratpoison-1.4.9/src/xrandr.o"
+  }
+]
